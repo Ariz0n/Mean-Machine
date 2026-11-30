@@ -1,21 +1,19 @@
 #!/bin/bash
-# Запуск контейнера: /entrypoint.sh ping | T4 | T5
+# Запуск контейнера: /entrypoint.sh ping | T3
 
 if [ "$1" == "ping" ]; then
     # только один json в stdout
-    echo '{"protocol_version": "1.0", "supported_tasks": ["T4", "T5"], "self_trained_rl": false, "preferred_speed_mps": null}'
+    echo '{"protocol_version": "1.0", "supported_tasks": ["T3"], "self_trained_rl": true, "preferred_speed_mps": 0.4}'
     exit 0
 fi
 
-if [ "$1" == "T4" ]; then
-    CMD="python3 -u /opt/go1/odom/odom_node.py"                # одометрия: /odom и TF odom -> trunk
-elif [ "$1" == "T5" ]; then
-    # одометрия + map -> odom + Nav2 + ArUco; при остановке ждем узлы не дольше 2 + 2 с
-    CMD="ros2 launch /opt/go1/nav/t5.launch.py sigterm_timeout:=2 sigkill_timeout:=2"
-else
-    echo "unknown mode: '$1' (use ping, T4 or T5)" >&2
+if [ "$1" != "T3" ]; then
+    echo "unknown mode: '$1' (use ping or T3)" >&2
     exit 2
 fi
+
+# политика ходьбы + Safety Block; при остановке ждем узлы не дольше 2 + 2 с
+CMD="ros2 launch /opt/go1/walk/t3.launch.py sigterm_timeout:=2 sigkill_timeout:=2"
 
 source /opt/ros/humble/setup.bash >&2
 source /home/ros/go1_ws/install/setup.bash >&2

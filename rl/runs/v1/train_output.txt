@@ -1,0 +1,16 @@
+step           0  t      96s  reward    16.99  len    996  track 575.603
+step  10,813,440  t     327s  reward    27.57  len   1000  track 604.587
+step  21,626,880  t     481s  reward    34.64  len   1000  track 747.032
+step  32,440,320  t     637s  reward    39.05  len   1000  track 873.067
+step  43,253,760  t     773s  reward    39.91  len   1000  track 892.380
+step  54,067,200  t     904s  reward    40.57  len   1000  track 907.459
+step  64,880,640  t    1038s  reward    40.50  len   1000  track 904.177
+step  75,694,080  t    1173s  reward    40.30  len    994  track 898.820
+step  86,507,520  t    1308s  reward    41.31  len   1000  track 928.141
+step  97,320,960  t    1442s  reward    40.21  len    989  track 898.995
+step 108,134,400  t    1576s  reward    40.96  len    997  track 918.561
+step 118,947,840  t    1710s  reward    40.57  len    995  track 907.811
+step 129,761,280  t    1842s  reward    40.45  len    990  track 906.361
+step 140,574,720  t    1976s  reward    40.61  len    996  track 911.371
+step 151,388,160  t    2122s  reward    40.91  len    994  track 920.977
+done in 2123 s, saved to /home/fedor/t3/runs/v1

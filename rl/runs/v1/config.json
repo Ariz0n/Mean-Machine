@@ -1,0 +1,157 @@
+{
+  "ACTION_SCALE": 0.25,
+  "AIR_TIME": 0.1,
+  "BASE_HEIGHT": 0.27,
+  "CLIP_REWARD_ZERO": false,
+  "CMD_EVERY": 250,
+  "CMD_STILL_PROB": 0.1,
+  "CMD_VX": [
+    -0.2,
+    0.8
+  ],
+  "CMD_VY": [
+    -0.3,
+    0.3
+  ],
+  "CMD_WZ": [
+    -0.8,
+    0.8
+  ],
+  "CTRL_DT": 0.02,
+  "DEFAULT_Q": [
+    0.0,
+    0.9,
+    -1.8,
+    0.0,
+    0.9,
+    -1.8,
+    0.0,
+    0.9,
+    -1.8,
+    0.0,
+    0.9,
+    -1.8
+  ],
+  "FALL_HEIGHT": 0.16,
+  "FALL_TILT_DEG": 50.0,
+  "FRICTION": [
+    0.4,
+    1.2
+  ],
+  "KD": 0.5,
+  "KP": 35.0,
+  "MAX_DELTA": 0.3,
+  "NOISE": {
+    "gyro": 0.2,
+    "gravity": 0.05,
+    "q": 0.01,
+    "dq": 1.5
+  },
+  "OBS_SCALE": {
+    "gyro": 0.25,
+    "dq": 0.05,
+    "cmd": [
+      2.0,
+      2.0,
+      0.25
+    ]
+  },
+  "OBS_SIZE": 45,
+  "POLICY_LAYERS": [
+    512,
+    256,
+    128
+  ],
+  "PPO": {
+    "num_timesteps": 150000000,
+    "num_evals": 15,
+    "episode_length": 1000,
+    "num_envs": 4096,
+    "batch_size": 512,
+    "num_minibatches": 32,
+    "unroll_length": 20,
+    "num_updates_per_batch": 4,
+    "learning_rate": 0.0003,
+    "entropy_cost": 0.01,
+    "discounting": 0.97,
+    "reward_scaling": 1.0,
+    "normalize_observations": true,
+    "action_repeat": 1,
+    "max_grad_norm": 1.0,
+    "clipping_epsilon": 0.2,
+    "seed": 0
+  },
+  "PUSH_EVERY": 250,
+  "PUSH_VEL": 0.5,
+  "Q_MAX": [
+    0.863,
+    4.501,
+    -0.888,
+    0.863,
+    4.501,
+    -0.888,
+    0.863,
+    4.501,
+    -0.888,
+    0.863,
+    4.501,
+    -0.888
+  ],
+  "Q_MIN": [
+    -0.863,
+    -0.686,
+    -2.818,
+    -0.863,
+    -0.686,
+    -2.818,
+    -0.863,
+    -0.686,
+    -2.818,
+    -0.863,
+    -0.686,
+    -2.818
+  ],
+  "REWARD_SCALES": {
+    "track_lin": 1.5,
+    "track_ang": 0.8,
+    "lin_z": -2.0,
+    "ang_xy": -0.05,
+    "orientation": -5.0,
+    "height": -10.0,
+    "torques": -0.0002,
+    "action_rate": -0.01,
+    "action_acc": -0.005,
+    "dof_vel": -0.0001,
+    "pose": -0.5,
+    "feet_air": 1.0,
+    "stand_still": -0.5,
+    "termination": -100.0
+  },
+  "TORQUE_LIMIT": [
+    23.7,
+    23.7,
+    35.55,
+    23.7,
+    23.7,
+    35.55,
+    23.7,
+    23.7,
+    35.55,
+    23.7,
+    23.7,
+    35.55
+  ],
+  "TRACK_SIGMA": 0.25,
+  "TRUNK_MASS_ADD": [
+    -0.5,
+    1.5
+  ],
+  "VALUE_LAYERS": [
+    512,
+    256,
+    128
+  ],
+  "jax_devices": [
+    "cuda:0"
+  ]
+}
